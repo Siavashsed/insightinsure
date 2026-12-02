@@ -566,5 +566,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Four Policy Clauses That Quietly Cost Families the Most",
+    "slug": "insurance-fine-print-costs-most",
+    "meta_description": "The fine print in insurance policies that costs people the most: percentage deductibles, exclusions, ACV clauses and claim deadlines, from a broker.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/8204324/pexels-photo-8204324.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iii.org",
+      "floodsmart.gov",
+      "content.naic.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FCA Just Banned Insurance Price Walking, And Your Renewal Letter Will Never Be the Same",
+    "slug": "fca-price-walking-ban-2021-retrospective",
+    "meta_description": "In May 2021 the FCA confirmed it will ban price walking from January 2022. A broker explains what loyal customers gain and what the rules still miss.",
+    "date": "March 27, 2021",
+    "date_iso": "2021-03-27",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/7731332/pexels-photo-7731332.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fca.org.uk",
+      "citizensadvice.org.uk"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
