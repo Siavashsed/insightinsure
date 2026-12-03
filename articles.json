@@ -602,5 +602,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Umbrella Insurance: Most People Buy Too Little Or Nothing At All",
+    "slug": "umbrella-insurance-who-needs-it-how-much",
+    "meta_description": "Umbrella insurance explained by a broker: who needs it, how much coverage makes sense, and what it won't cover. Plain numbers, no jargon.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/4934720/pexels-photo-4934720.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "nhtsa.gov",
+      "iii.org"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
