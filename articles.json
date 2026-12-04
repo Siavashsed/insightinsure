@@ -620,5 +620,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Bundling Home and Auto Insurance Saves You Money Until It Doesn't",
+    "slug": "bundling-home-auto-insurance-savings",
+    "meta_description": "Bundling home and auto insurance saves most people 5 to 25 percent, but not everyone. A broker explains when it backfires and how to check.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/15192734/pexels-photo-15192734.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iii.org",
+      "reuters.com",
+      "jdpower.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
