@@ -638,5 +638,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Declarations Page Is One Sheet. Most People Never Read It",
+    "slug": "read-declarations-page-five-minutes",
+    "meta_description": "Your declarations page shows what you actually bought. Here's how to read it in five minutes and catch the gaps before a claim does.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/7734569/pexels-photo-7734569.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "floodsmart.gov"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
