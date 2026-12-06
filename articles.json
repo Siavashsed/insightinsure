@@ -655,5 +655,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Almost Nobody Fights a Denied Insurance Claim, Which Is Your Edge",
+    "slug": "dispute-denied-insurance-claim-playbook",
+    "meta_description": "Dispute a denied insurance claim with a broker's playbook: read the letter, build the file, write the appeal, then escalate to regulators.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/7821913/pexels-photo-7821913.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "kff.org",
+      "healthcare.gov",
+      "naic.org",
+      "financial-ombudsman.org.uk",
+      "propublica.org"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
