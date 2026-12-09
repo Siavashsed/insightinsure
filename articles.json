@@ -675,5 +675,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Broker, Captive Agent or Direct Insurer? Your Situation Decides, Not the Ads",
+    "slug": "broker-captive-agent-direct-insurer",
+    "meta_description": "Independent broker vs captive agent vs direct insurer: who actually fits your life, where each one fails, and a simple way to pick before you renew.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/36729942/pexels-photo-36729942.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "content.naic.org",
+      "jdpower.com"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
