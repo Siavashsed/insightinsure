@@ -692,5 +692,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Medicare vs Medicare Advantage at 65 and Why I Pick Original",
+    "slug": "medicare-vs-medicare-advantage-at-65",
+    "meta_description": "Medicare vs Medicare Advantage for people turning 65: what each really costs, where the traps are, and why a broker usually picks Original Medicare.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/7735704/pexels-photo-7735704.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "kff.org",
+      "oig.hhs.gov",
+      "cms.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "State Farm Shut the Door in California, and Quote Sites Missed It",
+    "slug": "state-farm-california-pause-comparison-2023",
+    "meta_description": "In May 2023 State Farm stopped writing new California home policies. Here's what it did to insurance comparison shopping and what to do instead.",
+    "date": "January 26, 2023",
+    "date_iso": "2023-01-26",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/34938322/pexels-photo-34938322.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "newsroom.statefarm.com",
+      "reuters.com",
+      "cfpnet.com",
+      "insurance.ca.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
