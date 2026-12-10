@@ -730,5 +730,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Paycheck Is Your Biggest Asset, and You Probably Haven't Insured It",
+    "slug": "disability-insurance-more-than-life-insurance",
+    "meta_description": "Disability insurance covers the odds you're most likely to face: losing your income while alive. Here's what it costs, what to buy, and what to skip.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/4506244/pexels-photo-4506244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ssa.gov",
+      "cdc.gov",
+      "bls.gov"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
