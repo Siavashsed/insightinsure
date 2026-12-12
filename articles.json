@@ -748,5 +748,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Keeping Employer Coverage at 65 Can Cost You for Life",
+    "slug": "medicare-vs-employer-coverage-at-65",
+    "meta_description": "Medicare vs employer coverage at 65: the 20-employee rule, the Part B penalty, and the HSA trap, explained by an independent broker in plain English.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/8770134/pexels-photo-8770134.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "medicare.gov",
+      "cms.gov"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
