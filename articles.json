@@ -765,5 +765,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Gap Insurance and Extended Warranties: One Is Often Worth It, One Rarely Is",
+    "slug": "gap-insurance-extended-warranty-worth-it",
+    "meta_description": "Gap insurance can save you thousands in one narrow case. Most extended warranties are a dealer pitch. Here's how a broker tells them apart before you sign.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/7144210/pexels-photo-7144210.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "consumer.ftc.gov",
+      "iseecars.com",
+      "edmunds.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
