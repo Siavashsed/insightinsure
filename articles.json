@@ -802,5 +802,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Cheapest Car Insurance Quote Is Probably Missing Something",
+    "slug": "compare-car-insurance-quotes-correctly-2",
+    "meta_description": "Comparing car insurance quotes only works when the coverage matches line for line. Here's what a broker checks before trusting any price.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/38783384/pexels-photo-38783384.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iii.org",
+      "fca.org.uk",
+      "content.naic.org"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
