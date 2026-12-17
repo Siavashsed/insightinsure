@@ -820,5 +820,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "At 30, Buy Term Life Insurance and Ignore the Whole Life Pitch",
+    "slug": "life-insurance-at-30-honest-answer",
+    "meta_description": "Life insurance at 30: term beats whole life for most people. Real prices, the few exceptions, and how much coverage to buy.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/6964086/pexels-photo-6964086.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "limra.com",
+      "ssa.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Loyalty Penalty Got a Price Tag in 2019, and Insurers Flinched",
+    "slug": "insurance-loyalty-penalty-2019",
+    "meta_description": "In 2019 regulators put a number on the insurance loyalty penalty. Here's what the comparison-site fallout meant for your renewal and what to do about it.",
+    "date": "August 13, 2019",
+    "date_iso": "2019-08-13",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/8292825/pexels-photo-8292825.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "citizensadvice.org.uk",
+      "fca.org.uk",
+      "gov.uk"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
