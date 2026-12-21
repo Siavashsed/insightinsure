@@ -856,5 +856,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Low Premium Can Cost You $1,320 More",
+    "slug": "deductible-vs-premium-math",
+    "meta_description": "Health insurance deductibles vs premiums: a broker's simple formula for comparing plans by best, typical and worst year, with real numbers.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Cyrus Khorrami",
+    "image": "https://images.pexels.com/photos/7680736/pexels-photo-7680736.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "kff.org",
+      "healthcare.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
