@@ -874,5 +874,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Insurance Policies You're Missing Could Cost You Your House",
+    "slug": "insurance-policies-you-should-have-2",
+    "meta_description": "The insurance policies most people skip: disability, umbrella, flood and renters. A broker's take on which to buy first and why.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Jordan Kim",
+    "image": "https://images.pexels.com/photos/18865386/pexels-photo-18865386.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "ssa.gov",
+      "iii.org",
+      "floodsmart.gov",
+      "content.naic.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
