@@ -894,5 +894,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Premium Is a Bet, and You Can Change the Odds",
+    "slug": "how-insurers-price-your-premium",
+    "meta_description": "How insurance companies calculate your premium, which factors you control, and the moves that lower it without gutting your coverage.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Greta Holmstrom",
+    "image": "https://images.pexels.com/photos/5915289/pexels-photo-5915289.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iii.org",
+      "healthcare.gov",
+      "ftc.gov",
+      "content.naic.org",
+      "consumer.risk.lexisnexis.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FCA Just Called Time on Your Insurance Loyalty Penalty",
+    "slug": "fca-loyalty-penalty-price-walking-2020",
+    "meta_description": "The FCA's 2020 price walking proposal would stop home and car insurers charging loyal renewers more than new customers. Here's what to do now.",
+    "date": "July 31, 2020",
+    "date_iso": "2020-07-31",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/9064799/pexels-photo-9064799.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fca.org.uk",
+      "gov.uk"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
