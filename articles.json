@@ -932,5 +932,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Home Claim Can Die Before the Adjuster Even Shows Up",
+    "slug": "why-home-claims-get-denied",
+    "meta_description": "Why home insurance claims get denied, from slow leaks to flood exclusions, and what a broker says to do before you file.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/12083858/pexels-photo-12083858.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iii.org",
+      "floodsmart.gov",
+      "content.naic.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
