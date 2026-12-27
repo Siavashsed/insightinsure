@@ -950,5 +950,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "One Uninsured Day Can Haunt You. Switch Insurers This Way",
+    "slug": "switch-insurance-without-coverage-gap",
+    "meta_description": "Switch insurance providers without a gap in coverage: start the new policy first, match the exact time, then cancel the old one in writing.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Greta Holmstrom",
+    "image": "https://images.pexels.com/photos/36496955/pexels-photo-36496955.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fca.org.uk",
+      "gov.uk",
+      "askmid.com",
+      "handbook.fca.org.uk",
+      "insurance-research.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
