@@ -970,5 +970,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your 2% Deductible Could Be an $8,000 Surprise",
+    "slug": "insurance-fine-print-costs-most-2",
+    "meta_description": "The insurance fine print that costs people the most: percentage deductibles, roof payouts, water exclusions and limits. Check yours today.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/8730368/pexels-photo-8730368.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iii.org",
+      "floodsmart.gov",
+      "kff.org",
+      "content.naic.org"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
