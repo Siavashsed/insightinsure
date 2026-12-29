@@ -989,5 +989,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your State's Minimum Car Insurance Can Leave You Owing Thousands",
+    "slug": "how-much-car-insurance-you-need",
+    "meta_description": "How much car insurance do you need? For most drivers, 100/300/100 liability plus matching uninsured motorist cover. Here's why.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/33175651/pexels-photo-33175651.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "coxautoinc.com",
+      "flhsmv.gov",
+      "dmv.ca.gov",
+      "iii.org"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
