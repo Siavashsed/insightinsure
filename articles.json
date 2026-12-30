@@ -1008,5 +1008,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $300 Umbrella Policy Matters Even If You Aren't Rich",
+    "slug": "umbrella-insurance-who-actually-needs-it",
+    "meta_description": "Umbrella insurance isn't only for the wealthy. See who needs extra liability coverage, what it costs, and who can skip it.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/38083616/pexels-photo-38083616.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "dol.gov",
+      "instituteforlegalreform.com",
+      "iii.org",
+      "nhtsa.gov"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
