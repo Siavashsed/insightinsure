@@ -1027,5 +1027,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Homeowners Policy Pays for Burst Pipes, Not Rising Water",
+    "slug": "does-homeowners-insurance-cover-water-damage",
+    "meta_description": "Does homeowners insurance cover water damage? Sudden leaks, usually yes. Floods and sewer backups, usually no. Here's how to close the gap.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/41678591/pexels-photo-41678591.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iii.org",
+      "floodsmart.gov",
+      "consumerfinance.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "6 Million Insurance Customers Overpay, and the FCA Just Said So",
+    "slug": "fca-loyalty-penalty-report-2019",
+    "meta_description": "The FCA's 2019 loyalty penalty report says 6 million home and motor customers pay high prices. Here's what to do at renewal.",
+    "date": "February 24, 2019",
+    "date_iso": "2019-02-24",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/29765568/pexels-photo-29765568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fca.org.uk",
+      "citizensadvice.org.uk",
+      "gov.uk"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
