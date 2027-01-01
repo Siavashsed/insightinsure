@@ -1064,5 +1064,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Disability Insurance Covers the $2 Million Asset You Forgot",
+    "slug": "disability-insurance-income-protection-overlooked",
+    "meta_description": "Disability insurance protects your paycheck. See what work coverage misses, what Social Security pays and what to check in your policy today.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Patrick Lane",
+    "image": "https://images.pexels.com/photos/6753240/pexels-photo-6753240.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ssa.gov",
+      "bls.gov",
+      "irs.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
